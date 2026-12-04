@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet"><title>GATE Progress Tracker 2027: Free GATE CS Study Planner | AbhiHub</title>
+<meta name="description" content="Free GATE CS 2027 progress tracker and daily study planner. Track hours, PYQs and mock scores, see your backlog and share your progress. No sign-up.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#081329"><meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://abhihub.edu.eu.org/gate-cs-tracker/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AbhiHub"><meta property="og:title" content="GATE Progress Tracker 2027: Free GATE CS Study Planner | AbhiHub"><meta property="og:description" content="Free GATE CS 2027 progress tracker and daily study planner. Track hours, PYQs and mock scores, see your backlog and share your progress. No sign-up."><meta property="og:url" content="https://abhihub.edu.eu.org/gate-cs-tracker/"><meta property="og:image" content="https://abhihub.edu.eu.org/gate-cs-tracker/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="GATE Progress Tracker 2027: Free GATE CS Study Planner | AbhiHub"><meta name="twitter:description" content="Free GATE CS 2027 progress tracker and daily study planner. Track hours, PYQs and mock scores, see your backlog and share your progress. No sign-up."><meta name="twitter:image" content="https://abhihub.edu.eu.org/gate-cs-tracker/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f5a524'/%3E%3Ctext x='32' y='46' font-size='38' font-weight='800' text-anchor='middle' font-family='Arial' fill='%232a1a00'%3EA%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "GATE CS 2027 Progress Tracker", "url": "https://abhihub.edu.eu.org/gate-cs-tracker/", "description": "Free GATE CS 2027 progress tracker and daily study planner. Track hours, PYQs and mock scores, see your backlog and share your progress. No sign-up.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en-IN", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "publisher": {"@type": "Organization", "name": "AbhiHub", "url": "https://abhihub.edu.eu.org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a GATE progress tracker?", "acceptedAnswer": {"@type": "Answer", "text": "It is a planner that shows how much of your GATE preparation is done and how much is left. This one covers a day-by-day GATE CS 2027 plan from 3 Dec 2026 to 28 Jan 2027, with study hours, PYQs, mock scores, backlog and streaks."}}, {"@type": "Question", "name": "Is my progress saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Progress is saved in your own browser on your device as you tick days and type notes. It is not uploaded anywhere. Export a backup from Settings and tools in case you clear your browser data."}}, {"@type": "Question", "name": "Does it work on a phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The page is built for small screens, and you can add it to your home screen from your browser menu."}}, {"@type": "Question", "name": "What do marks unlocked mean?", "acceptedAnswer": {"@type": "Answer", "text": "Each subject carries its average marks from the official GATE 2026 CS-1 and CS-2 papers, 85 technical marks in total. Finishing a subject's days fills the counter. It shows where marks live and is not a score prediction."}}, {"@type": "Question", "name": "Can I share my progress on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open Share your progress, choose a style and size, then share or download the card as an image."}}]}]}</script>
+
+<style>
+:root{--bg:#081329;--panel:#0f1f3d;--panel2:#142a50;--text:#eaf0fa;--muted:#8fa3c4;--accent:#f5a524;--accent-ink:#2a1a00;--good:#3dd6a0;--warn:#ffc857;--bad:#ff6b6b;--line:#1f3560;--line2:#2b4676;--fd:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--fb:"Figtree","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--fb);font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;margin:auto;padding:0 18px 70px}
+.brandbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.15rem var(--fd);letter-spacing:-.01em}
+.brand{color:inherit;text-decoration:none}.brand:hover span:last-child{text-decoration:underline;text-underline-offset:3px}.brand .mk{width:30px;height:30px;border-radius:9px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:800 1rem var(--fd)}
+.brand em{font-style:normal;color:var(--accent)}
+.brandbar .tag{color:var(--muted);font-size:.85rem}
+header{padding:26px 0 8px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-end}
+h1{margin:0;font:800 clamp(2rem,5vw,3rem)/1.02 var(--fd);letter-spacing:-.025em}
+h2{margin:0 0 12px;font:700 1.1rem var(--fd);letter-spacing:-.01em}
+.sub,.ss{color:var(--muted)}.sub{max-width:52ch;margin-top:8px}.ss{font-size:.84rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.g2e{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}
+.grid>.panel{margin-top:0}
+@media(max-width:820px){.g2,.g2e{grid-template-columns:1fr}.brandbar .tag{display:none}}
+button,select,input,textarea{font:inherit}
+button{background:var(--panel2);color:var(--text);border:1px solid var(--line2);border-radius:10px;padding:8px 14px;cursor:pointer;transition:background .15s,border-color .15s}
+button:hover{background:#1b3665;border-color:#3d5f9a}button.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}button.pri:hover{background:#ffb83f}
+button.danger{background:transparent;border-color:#7a3340;color:#ffb3b3}button.danger:hover{background:#3a1822}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+select,input[type=number],input[type=date],textarea{background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:9px;padding:7px 10px}
+textarea{width:100%;min-height:62px;margin-top:8px;resize:vertical}
+input[type=checkbox]{width:19px;height:19px;accent-color:var(--accent);vertical-align:middle}
+.settings{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.settings label{color:var(--muted);font-size:.84rem}
+.eyebrow{font:600 .95rem var(--fb);color:var(--accent)}
+.mtitle{font:750 1.7rem/1.15 var(--fd);letter-spacing:-.015em;margin:6px 0}
+#top>.panel:first-child{border-color:#5a4417;background:linear-gradient(180deg,#152a52 0,var(--panel) 70%);box-shadow:inset 4px 0 0 var(--accent)}
+.notes{color:#b9c8e2;font-size:.94rem;margin:8px 0}
+.motive{margin-top:14px;padding:11px 14px;border-radius:10px;background:var(--panel2);border-left:3px solid var(--accent)}
+.motive.bad{border-left-color:var(--bad)}.motive.good{border-left-color:var(--good)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.backlog{margin-top:12px;font-size:.88rem}.backlog div{padding:7px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.ringbox{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.rbg{fill:none;stroke:var(--line);stroke-width:14}.rfg{fill:none;stroke:var(--accent);stroke-width:14;stroke-linecap:round}
+.rt{fill:var(--text);font:800 30px var(--fd);text-anchor:middle}.rs{fill:var(--muted);font-size:12px;text-anchor:middle}
+.burden b{font:700 1.15rem var(--fd)}.burden li{margin:4px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 15px}
+.sl{color:var(--muted);font-size:.84rem}.sv{font:750 1.85rem/1.1 var(--fd);letter-spacing:-.02em;margin:4px 0}
+.stat.bad{border-color:#7a3340}.stat.bad .sv{color:var(--bad)}.stat.warn .sv{color:var(--accent)}.stat.good .sv{color:var(--good)}
+svg.chart{width:100%;height:auto;display:block}
+.ax{stroke:var(--line2);stroke-width:1}.axt{fill:var(--muted);font-size:10px}
+.l-ideal{fill:none;stroke:#5f78a3;stroke-width:2;stroke-dasharray:5 4}.l-act{fill:none;stroke:var(--accent);stroke-width:3}
+.l-today{stroke:var(--text);stroke-dasharray:3 3;stroke-width:1.5}.l-tgt{stroke:var(--good);stroke-dasharray:4 4;stroke-width:1.5}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-top:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:middle}
+.heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(28px,1fr));gap:5px}
+.hc{aspect-ratio:1;border-radius:7px;background:var(--line);cursor:pointer;border:2px solid transparent;font-size:.64rem;display:flex;align-items:center;justify-content:center;color:var(--bg);font-weight:700}
+.hc.done{background:var(--accent)}.hc.part{background:repeating-linear-gradient(135deg,var(--accent) 0 4px,#8a5d10 4px 8px)}.hc.skip{background:#8e8bd8}.hc.late{background:var(--bad)}.hc.today{border-color:var(--text)}.hc.fut{color:var(--muted)}
+.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.subj{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:13px}.sh{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:9px 0}.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.chip2{white-space:nowrap;font-size:.74rem;padding:2px 9px;border-radius:99px;background:var(--line);color:#cfdbf0}
+.chip2.good{background:#0f4a3a;color:#b8f5e0}.chip2.warn{background:#5b3d08;color:#ffe2a6}.chip2.bad{background:#5a1f2b;color:#ffc9c9}
+.wk{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-top:1px solid var(--line);font-size:.9rem}
+.leak{display:grid;grid-template-columns:90px 1fr 28px;gap:8px;align-items:center;margin:6px 0;font-size:.88rem}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.badge{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center;opacity:.45;filter:grayscale(1)}.badge.ok{opacity:1;filter:none;border-color:#7a5a1c;background:linear-gradient(180deg,#2a2a3a,var(--panel2))}
+.badge .ic{display:grid;place-items:center;width:38px;height:38px;margin:0 auto 6px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 1rem var(--fd)}.badge b{display:block;font-size:.88rem}
+.day{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line2);border-radius:12px;padding:15px;margin-top:12px}
+.day.done{border-left-color:var(--good)}.day.late{border-left-color:var(--bad)}.day.today{border-left-color:var(--accent);box-shadow:0 0 0 1px #f5a52444}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.title{font:650 1.02rem var(--fd)}
+.subject{display:inline-block;background:var(--line);color:#cfdbf0;padding:2px 10px;border-radius:99px;font-size:.76rem;margin-top:5px}
+.fields{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.fields input[type=number]{width:96px}.fields label{font-size:.84rem;color:var(--muted)}
+.chip{padding:4px 11px;font-size:.8rem;border-radius:99px;background:var(--line);border-color:transparent}.chip.on{background:#7a3340;color:#fff}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px;align-items:center}.filters button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.foot{color:var(--muted);font-size:.84rem;margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
+
+#stats{margin-top:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.hdr-note{color:var(--muted);font-size:.95rem}
+header{align-items:baseline}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.tab{background:transparent;border-color:transparent;color:var(--muted)}.tab.on{background:var(--panel2);border-color:var(--line2);color:var(--text);font-weight:700}
+.acc{padding:4px 18px}
+details>summary{cursor:pointer;list-style:none;padding:13px 0;font-weight:600;display:flex;align-items:center;gap:8px;min-height:44px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+details[open]>summary::after{transform:rotate(-135deg)}
+.acc>details+details{border-top:1px solid var(--line)}
+.dbody{padding:0 0 16px}
+.cnt{background:var(--accent);color:var(--accent-ink);border-radius:99px;font-size:.75rem;font-weight:700;padding:1px 8px}
+#stats>details{margin-top:6px}#stats>details>summary{color:var(--muted);font-weight:500;padding:10px 0;min-height:40px}#stats .dbody{padding:0 0 6px}
+.day{padding:14px 16px}.day .top{align-items:center;flex-wrap:nowrap}.day .tl{min-width:0}.act{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.day>details>summary{padding:8px 0 0;min-height:36px;color:var(--muted);font-weight:500;font-size:.88rem}
+@media(max-width:560px){.day .top{flex-wrap:wrap}}
+.stat .sv{font-size:2rem}
+
+.savestat{font-size:.82rem;color:var(--good);margin-top:2px;text-align:right}.savestat.bad{color:var(--bad)}
+.sharegrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+.sharectl{display:grid;gap:12px}.fl{display:grid;gap:6px;font-size:.88rem;color:var(--muted)}
+.fl input[type=text]{background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:9px;padding:9px 11px;width:100%}
+.cardcv{width:100%;height:auto;border-radius:12px;border:1px solid var(--line2)}
+@media(max-width:700px){.sharegrid{grid-template-columns:1fr}.cardcv{max-width:300px;justify-self:center}.savestat{text-align:left}}
+
+.h1s{display:block;font:600 clamp(1rem,2.6vw,1.3rem)/1.3 var(--fb);letter-spacing:0;color:var(--muted);margin-top:6px}
+#about h3{font:650 1rem var(--fd);margin:14px 0 4px}#about p{margin:0;color:#b9c8e2;max-width:68ch}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom);-webkit-text-size-adjust:100%}
+@media(max-width:700px){
+ select,input[type=number],input[type=date],input[type=text],textarea{font-size:16px}
+ button{min-height:44px}.chip{min-height:36px}
+ .wrap{padding:0 14px 60px}.panel{padding:15px}.mtitle{font-size:1.45rem}
+ .settings{width:100%}.hdr-note{width:100%}
+ .g4,#stats .g3{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:12px}.stat .sv{font-size:1.6rem}
+ .day .top{flex-wrap:wrap}.day .act{width:100%}.day .act button.pri{flex:1}
+ .fields input[type=number]{width:84px}.leak{grid-template-columns:76px 1fr 24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="wrap">
+<div class="brandbar"><a class="brand" href="https://abhihub.edu.eu.org" target="_blank" rel="noopener" aria-label="AbhiHub website"><span class="mk">A</span><span>Abhi<em>Hub</em></span></a><div class="tag">Your study desk, set up around you</div></div>
+<header>
+ <h1>GATE CS 2027 <span class="h1s">progress tracker</span></h1>
+ <div class="hdr-note"><div id="hdrnote"></div><div id="savestat" class="savestat" aria-live="polite"></div></div>
+</header>
+<section class="grid g2" id="top"></section>
+<section id="stats"></section>
+<section class="panel" id="prog"></section>
+<section class="panel acc" id="insights"></section>
+<section id="controls"></section>
+<main id="list"></main>
+<section class="panel acc" id="share"></section>
+<section class="panel acc" id="tools"></section>
+<section class="panel acc" id="about"><details><summary>About this GATE progress tracker</summary><div class="dbody"><p class="ss" style="margin-top:0">A free daily study planner for GATE CS 2027 by <a href="https://abhihub.edu.eu.org" target="_blank" rel="noopener" style="color:var(--accent)">AbhiHub</a>. No sign-up. Exam dates: 6, 7, 13, 14, 20 and 21 Feb 2027.</p><h3>What is a GATE progress tracker?</h3><p>It is a planner that shows how much of your GATE preparation is done and how much is left. This one covers a day-by-day GATE CS 2027 plan from 3 Dec 2026 to 28 Jan 2027, with study hours, PYQs, mock scores, backlog and streaks.</p><h3>Is my progress saved?</h3><p>Yes. Progress is saved in your own browser on your device as you tick days and type notes. It is not uploaded anywhere. Export a backup from Settings and tools in case you clear your browser data.</p><h3>Does it work on a phone?</h3><p>Yes. The page is built for small screens, and you can add it to your home screen from your browser menu.</p><h3>What do marks unlocked mean?</h3><p>Each subject carries its average marks from the official GATE 2026 CS-1 and CS-2 papers, 85 technical marks in total. Finishing a subject's days fills the counter. It shows where marks live and is not a score prediction.</p><h3>Can I share my progress on Instagram?</h3><p>Yes. Open Share your progress, choose a style and size, then share or download the card as an image.</p></div></details></section>
+<noscript><p style="padding:16px;color:#eaf0fa">The GATE CS 2027 progress tracker needs JavaScript to run. Please enable it in your browser.</p></noscript>
+<div class="foot">Marks weight is each subject's average in the official GATE 2026 CS-1 and CS-2 papers (85 technical marks). It shows where marks live and is not a score prediction. Your CS paper's slot is known only from the admit card.</div>
+<script>
+const TASKS=[{"id": "t0", "date": "2026-12-03", "subject": "PDS", "title": "PDS: C fundamentals, operators, control flow, functions", "notes": "Learn data types, operators, precedence, loops, functions, scope. Solve 25 C-output PYQs from 2022-2026.", "minutes": 330}, {"id": "t1", "date": "2026-12-04", "subject": "PDS", "title": "PDS: Pointers, arrays, strings", "notes": "Learn pointers, pointer arithmetic, arrays, strings, parameter passing. Solve 30 PYQs; trace 10 programs.", "minutes": 330}, {"id": "t2", "date": "2026-12-05", "subject": "PDS", "title": "PDS: Recursion, static variables, scope, C traps", "notes": "Learn recursion, call stack, static/global/local variables. Solve 30 PYQs; trace 10 recursive programs.", "minutes": 330}, {"id": "t3", "date": "2026-12-06", "subject": "PDS", "title": "PDS: Stacks, queues, linked lists", "notes": "Learn stack, queue, circular queue, singly/doubly/circular linked lists. Solve 30 PYQs.", "minutes": 330}, {"id": "t4", "date": "2026-12-07", "subject": "PDS", "title": "PDS: Trees, binary trees, traversals, BST", "notes": "Learn tree properties, traversals, BST insertion/deletion/search. Solve 35 PYQs.", "minutes": 330}, {"id": "t5", "date": "2026-12-08", "subject": "PDS", "title": "PDS: Heaps, hashing, PDS mixed revision", "notes": "Learn min/max heaps, heapify, priority queues, hashing, collision resolution. Solve 35 mixed PDS PYQs; revise errors.", "minutes": 330}, {"id": "t6", "date": "2026-12-09", "subject": "Algorithms", "title": "Algorithms: Asymptotics, recurrences, complexity", "notes": "Learn Big-O/Omega/Theta, recurrences, Master theorem. Solve 30 PYQs.", "minutes": 330}, {"id": "t7", "date": "2026-12-10", "subject": "Algorithms", "title": "Algorithms: Sorting and searching", "notes": "Learn all major sorting algorithms, stability, complexity, binary search. Solve 35 PYQs; trace algorithms.", "minutes": 330}, {"id": "t8", "date": "2026-12-11", "subject": "Algorithms", "title": "Algorithms: Greedy, DP basics, divide and conquer", "notes": "Learn greedy-choice property, Huffman, knapsack, LCS, matrix chain; DP basics only. Solve 30 PYQs.", "minutes": 330}, {"id": "t9", "date": "2026-12-12", "subject": "Algorithms", "title": "Algorithms: Graph representations, BFS, DFS, topological sort", "notes": "Learn adjacency matrix/list, BFS, DFS, cycle detection, topological sorting. Solve 35 PYQs.", "minutes": 330}, {"id": "t10", "date": "2026-12-13", "subject": "Algorithms", "title": "Algorithms: MST and shortest paths", "notes": "Learn Prim, Kruskal, Dijkstra, Bellman-Ford. Solve 40 PYQs; trace algorithms on 5 graphs.", "minutes": 360}, {"id": "t11", "date": "2026-12-14", "subject": "Discrete Mathematics", "title": "Discrete Maths: Graph theory + Algorithms revision", "notes": "Learn graph theory, connectivity, trees, Euler/Hamiltonian, coloring. Solve 30 PYQs; revise Algorithms errors.", "minutes": 330}, {"id": "t12", "date": "2026-12-15", "subject": "TOC", "title": "TOC: Regular languages, DFA, NFA, regex", "notes": "Learn DFA/NFA, regex, closure properties, pumping lemma, DFA minimization. Solve 40 PYQs.", "minutes": 360}, {"id": "t13", "date": "2026-12-16", "subject": "TOC", "title": "TOC: Context-free grammars, PDA, closure properties", "notes": "Learn CFG, derivations, ambiguity, PDA, CFL properties. Solve 35 PYQs.", "minutes": 330}, {"id": "t14", "date": "2026-12-17", "subject": "TOC", "title": "TOC: Turing machines, decidability, reductions", "notes": "Learn TM, recursive/enumerable languages, decidability, reductions. Solve 25 PYQs.", "minutes": 330}, {"id": "t15", "date": "2026-12-18", "subject": "Compiler Design", "title": "Compiler: Lexical analysis, CFG review, top-down parsing", "notes": "Learn compiler phases, lexical analysis, CFG, LL parsing, FIRST/FOLLOW. Solve 30 PYQs.", "minutes": 330}, {"id": "t16", "date": "2026-12-19", "subject": "Compiler Design", "title": "Compiler: LR parsing, SDT, intermediate code, optimization", "notes": "Learn LR/SLR/CLR/LALR, SDT, three-address code, basic blocks, optimization. Solve 35 PYQs.", "minutes": 360}, {"id": "t17", "date": "2026-12-20", "subject": "COA", "title": "COA: Number systems, instruction formats, addressing modes", "notes": "Learn binary/hex, signed representation, instruction formats, addressing modes, instruction cycle. Solve 30 PYQs.", "minutes": 330}, {"id": "t18", "date": "2026-12-21", "subject": "COA", "title": "COA: Pipelining, hazards, datapath, control unit", "notes": "Learn pipeline stages, speedup, CPI, hazards, forwarding, stalls, datapath/control. Solve 35 PYQs.", "minutes": 360}, {"id": "t19", "date": "2026-12-22", "subject": "COA", "title": "COA: Cache, memory hierarchy, virtual memory", "notes": "Learn direct/associative/set-associative cache, hit/miss, AMAT, replacement, virtual memory. Solve 40 PYQs.", "minutes": 360}, {"id": "t20", "date": "2026-12-23", "subject": "COA", "title": "COA: IEEE 754, interrupts, DMA, I/O + Digital Logic start", "notes": "Learn IEEE 754, interrupts, DMA, I/O. Start Digital Logic: number systems and Boolean algebra. Solve 30 PYQs.", "minutes": 330}, {"id": "t21", "date": "2026-12-24", "subject": "Digital Logic", "title": "Digital Logic: Boolean algebra, K-maps, combinational circuits", "notes": "Learn Boolean laws, K-maps, SOP/POS, adders, multiplexers, decoders. Solve 35 PYQs.", "minutes": 330}, {"id": "t22", "date": "2026-12-25", "subject": "Digital Logic", "title": "Digital Logic: Sequential circuits, flip-flops, counters, FSM", "notes": "Learn latches, flip-flops, timing diagrams, counters, registers, FSMs. Solve 30 PYQs.", "minutes": 330}, {"id": "t23", "date": "2026-12-26", "subject": "OS", "title": "OS: Processes, threads, fork, system calls", "notes": "Learn process states, PCB, threads, fork, system calls, context switching. Solve 30 PYQs; trace fork outputs.", "minutes": 330}, {"id": "t24", "date": "2026-12-27", "subject": "OS", "title": "OS: CPU scheduling", "notes": "Learn FCFS, SJF, SRTF, priority, Round Robin, multilevel queues; turnaround/waiting/response time. Solve 40 PYQs; draw Gantt charts.", "minutes": 360}, {"id": "t25", "date": "2026-12-28", "subject": "OS", "title": "OS: Synchronization, semaphores, deadlock", "notes": "Learn critical section, mutex, semaphores, producer-consumer, reader-writer, dining philosophers, deadlock conditions/prevention/avoidance/detection. Solve 40 PYQs.", "minutes": 360}, {"id": "t26", "date": "2026-12-29", "subject": "OS", "title": "OS: Paging, TLB, memory management, page replacement", "notes": "Learn logical/physical addresses, paging, page tables, TLB, EAT, FIFO/LRU/Optimal, segmentation, virtual memory. Solve 45 PYQs.", "minutes": 360}, {"id": "t27", "date": "2026-12-30", "subject": "OS", "title": "OS: File systems, disk scheduling, OS revision", "notes": "Learn file allocation, directories, FCFS/SSTF/SCAN/C-SCAN. Solve 30 PYQs; revise all OS errors.", "minutes": 330}, {"id": "t28", "date": "2026-12-31", "subject": "Networks", "title": "Networks: OSI/TCP-IP, error control, sliding window", "notes": "Learn layers, framing, error detection/correction, Stop-and-Wait, Go-Back-N, Selective Repeat, delay/throughput. Solve 30 PYQs.", "minutes": 330}, {"id": "t29", "date": "2027-01-01", "subject": "Networks", "title": "Networks: IPv4, subnetting, CIDR, fragmentation, NAT", "notes": "Learn IPv4 addressing, subnet masks, CIDR, subnetting, fragmentation, NAT. Solve 40 PYQs; practice 15 subnetting problems.", "minutes": 360}, {"id": "t30", "date": "2027-01-02", "subject": "Networks", "title": "Networks: TCP, routing, application layer", "notes": "Learn TCP handshake, flow/congestion control, sequence numbers, routing, DNS, HTTP. Solve 35 PYQs.", "minutes": 330}, {"id": "t31", "date": "2027-01-03", "subject": "DBMS", "title": "DBMS: ER model, relational model, relational algebra, SQL", "notes": "Learn ER diagrams, keys, constraints, relational algebra/calculus, SQL. Solve 35 PYQs.", "minutes": 330}, {"id": "t32", "date": "2027-01-04", "subject": "DBMS", "title": "DBMS: Functional dependencies, normalization, transactions", "notes": "Learn FDs, closure, candidate keys, 1NF-BCNF, ACID, serializability, recoverability, 2PL. Solve 40 PYQs.", "minutes": 360}, {"id": "t33", "date": "2027-01-05", "subject": "DBMS", "title": "DBMS: Indexing, B/B+ trees, DBMS revision", "notes": "Learn indexing, B/B+ trees; revise all DBMS errors. Solve 25 PYQs.", "minutes": 330}, {"id": "t34", "date": "2027-01-06", "subject": "Engineering Mathematics", "title": "Engineering Maths: Linear algebra", "notes": "Learn matrices, rank, determinants, inverse, linear systems, eigenvalues. Solve 35 PYQs.", "minutes": 330}, {"id": "t35", "date": "2027-01-07", "subject": "Engineering Mathematics", "title": "Engineering Maths: Probability and statistics", "notes": "Learn probability, conditional probability, Bayes, random variables, expectation, variance, distributions. Solve 35 PYQs.", "minutes": 330}, {"id": "t36", "date": "2027-01-08", "subject": "Engineering Mathematics", "title": "Engineering Maths: Calculus, logic, relations, combinatorics, groups", "notes": "Learn limits, continuity, differentiation, integration, maxima/minima, propositional/FOL, relations, combinatorics, groups. Solve 40 PYQs.", "minutes": 360}, {"id": "t37", "date": "2027-01-09", "subject": "Mock Test", "title": "Full timed paper: Official GATE 2026 CS-1", "notes": "Take official GATE 2026 CS-1 under 3-hour timed conditions. Record score, accuracy, unattempted questions, time wasted.", "minutes": 180}, {"id": "t38", "date": "2027-01-10", "subject": "Mock Test", "title": "Mock analysis + weak-topic repair", "notes": "Analyze every wrong/skipped question. Classify errors: concept, calculation, misreading, time pressure. Revise related topics and redo incorrect questions.", "minutes": 240}, {"id": "t39", "date": "2027-01-11", "subject": "Mock Test", "title": "Full timed paper: Official GATE 2026 CS-2", "notes": "Take official GATE 2026 CS-2 under 3-hour timed conditions. Record score, accuracy, unattempted questions, time wasted.", "minutes": 180}, {"id": "t40", "date": "2027-01-12", "subject": "Mock Test", "title": "Mock analysis + weak-topic repair", "notes": "Analyze every wrong/skipped question. Revise weak topics; update error log; redo incorrect questions.", "minutes": 240}, {"id": "t41", "date": "2027-01-13", "subject": "Mock Test", "title": "Full mock 3 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t42", "date": "2027-01-14", "subject": "Mock Test", "title": "Full mock 4 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t43", "date": "2027-01-15", "subject": "Mock Test", "title": "Full mock 5 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t44", "date": "2027-01-16", "subject": "Mock Test", "title": "Full mock 6 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t45", "date": "2027-01-17", "subject": "Mock Test", "title": "Full mock 7 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t46", "date": "2027-01-18", "subject": "Mock Test", "title": "Full mock 8 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t47", "date": "2027-01-19", "subject": "Mock Test", "title": "Full mock 9 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t48", "date": "2027-01-20", "subject": "Mock Test", "title": "Full mock 10 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors, identify repeated mistake patterns, revise weak topics.", "minutes": 300}, {"id": "t49", "date": "2027-01-21", "subject": "Final Revision", "title": "Final revision: PDS + Algorithms", "notes": "Revise C tracing, recursion, trees, heaps, hashing, graph algorithms, complexity. Revise error log only.", "minutes": 330}, {"id": "t50", "date": "2027-01-22", "subject": "Final Revision", "title": "Final revision: COA + Digital Logic", "notes": "Revise cache, pipelining, addressing, IEEE 754, interrupts, K-maps, sequential circuits. Revise error log only.", "minutes": 330}, {"id": "t51", "date": "2027-01-23", "subject": "Final Revision", "title": "Final revision: OS + DBMS", "notes": "Revise scheduling, paging, synchronization, deadlock, normalization, transactions, indexing. Revise error log only.", "minutes": 330}, {"id": "t52", "date": "2027-01-24", "subject": "Final Revision", "title": "Final revision: Networks + TOC", "notes": "Revise subnetting, TCP, sliding window, regular/context-free languages, decidability. Revise error log only.", "minutes": 330}, {"id": "t53", "date": "2027-01-25", "subject": "Final Revision", "title": "Final revision: Compiler + Mathematics", "notes": "Revise parsing, SDT, optimization, linear algebra, probability, calculus, logic. Revise error log only.", "minutes": 330}, {"id": "t54", "date": "2027-01-26", "subject": "Mock Test", "title": "Full mock 11 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors; revise only repeated mistakes.", "minutes": 300}, {"id": "t55", "date": "2027-01-27", "subject": "Mock Test", "title": "Full mock 12 + analysis", "notes": "Take a full-length 3-hour mock. Analyze errors; revise only repeated mistakes.", "minutes": 300}, {"id": "t56", "date": "2027-01-28", "subject": "Final Revision", "title": "Final light revision and exam readiness", "notes": "Light revision: formula sheets, error log, high-frequency topics, exam interface, admit card, reporting time. No new topics.", "minutes": 300}];
+
+const EXAM_DEFAULT='2027-02-06';
+const MARKS={"PDS":12,"Algorithms":9,"Discrete Mathematics":4.5,"TOC":6,"Compiler Design":5.5,"COA":9.5,"Digital Logic":6,"OS":9.5,"Networks":8.5,"DBMS":6,"Engineering Mathematics":8.5};
+const ERR=['Concept','Calculation','Misread','Time','Silly'];
+const ADVICE={Concept:'Re-learn the idea from notes, then redo the question cold the next day.',Calculation:'Slow down on arithmetic: write each step and re-check units and powers of 2.',Misread:'Underline what is asked and the constraints before touching the options.',Time:'Practise with a per-question clock; skip and return instead of sinking time.',Silly:'Do a 20-second sanity check before submitting each answer.'};
+const QUOTES=['A rank is built out of ordinary days.','Trace by hand; the exam will not let you guess.','Accuracy first. Speed arrives once accuracy is stable.','One more PYQ than yesterday.','Review a mistake within 24 hours or you will repeat it.','You do not need motivation, only the next block.','Boring and consistent beats brilliant and occasional.','Protect the streak. Start with ten minutes.'];
+const KEY='gate_cs_2027_progress_v3',OLDKEY='gate_cs_2027_progress_v2';
+
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+const isoOf=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const todayISO=()=>isoOf(new Date());
+const parseD=s=>{const p=s.split('-').map(Number);return new Date(p[0],p[1]-1,p[2])};
+const dayDiff=(a,b)=>Math.round((parseD(b)-parseD(a))/86400000);
+const addDays=(s,n)=>{const d=parseD(s);d.setDate(d.getDate()+n);return isoOf(d)};
+const f1=n=>String(Math.round(n*10)/10);
+const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const fmtDate=(s,y)=>parseD(s).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:y?'numeric':undefined});
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}
+const SAVE={ok:lsSet('gate_cs_probe','1'),at:null,persist:null};
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().then(r=>{SAVE.persist=r;paintSave();});}catch(e){}
+function paintSave(){const el=document.getElementById('savestat');if(!el)return;el.className='savestat'+(SAVE.ok?'':' bad');el.textContent=SAVE.ok?('Saved on this device'+(SAVE.at?' at '+SAVE.at:'')):'Cannot save in this browser (private mode?). Export a backup.';}
+
+TASKS.forEach((t,i)=>{t.idx=i;t.hours=(t.minutes+30)/60;const m=/Solve (\d+)/.exec(t.notes);t.pyq=m?+m[1]:0;t.isMock=t.subject==='Mock Test'&&/^Full/.test(t.title);});
+const SUBJ_ORDER=[...new Set(TASKS.map(t=>t.subject))];
+const SUBJ_N={};TASKS.forEach(t=>{SUBJ_N[t.subject]=(SUBJ_N[t.subject]||0)+1});
+const PLAN_START=TASKS[0].date,PLAN_END=TASKS[TASKS.length-1].date;
+const TOTAL_H=TASKS.reduce((a,t)=>a+t.hours,0);
+const AVG_H=TOTAL_H/TASKS.length;
+
+function normalize(o){
+ if(!o||typeof o!=='object')o={};
+ if(!o.tasks&&Object.keys(o).some(k=>/^t\d+$/.test(k)))o={tasks:o};
+ o.tasks=o.tasks||{};o.over=o.over||{};
+ o.settings=Object.assign({examDate:EXAM_DEFAULT,target:60},o.settings||{});
+ return o;
+}
+function load(){
+ const raw=lsGet(KEY);
+ if(raw){try{return normalize(JSON.parse(raw))}catch(e){}}
+ let old={};const r2=lsGet(OLDKEY);if(r2){try{old=JSON.parse(r2)}catch(e){}}
+ return normalize({tasks:old});
+}
+let S=load();
+let FILTER='focus',SUBJ='',TAB='burn',OPEN={};
+const dt=(id,sum,body,def)=>`<details ${(OPEN[id]===undefined?def:OPEN[id])?'open':''} ontoggle="OPEN['${id}']=this.open"><summary>${sum}</summary><div class="dbody">${body}</div></details>`;
+const nh=h=>h.replace(/<h2>.*?<\/h2>/,'');
+function setTab(t){TAB=t;render();}
+function save(){SAVE.ok=lsSet(KEY,JSON.stringify(S));SAVE.at=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});render();}
+const g=t=>S.tasks[t.id]||{};
+const w=t=>S.tasks[t.id]||(S.tasks[t.id]={});
+const eff=t=>S.over[t.id]||t.date;
+const num=v=>{const n=parseFloat(v);return isNaN(n)?null:n};
+function acc(s){
+ const d=num(s.pyqDone),c=num(s.pyqCorrect);
+ if(d&&d>0&&c!==null)return Math.max(0,Math.min(100,Math.round(100*c/d)));
+ const l=num(s.score);return l===null?null:l;
+}
+function actualHours(t){const s=g(t),h=num(s.hours);if(h!==null)return h+(s.apt?0.5:0);return s.done?t.hours:0;}
+function doneDate(t){const s=g(t);return s.done?(s.doneOn||t.date):null;}
+function actualDate(t){const s=g(t);return s.done?(s.doneOn||t.date):eff(t);}
+function isWeak(t){const s=g(t),a=acc(s),c=num(s.confidence);return (a!==null&&a<60)||(c!==null&&c<=5)||s.status==='partial'||s.status==='skipped';}
+
+function metrics(){
+ const today=todayISO();
+ const M={today,doneN:0,undoneN:0,doneH:0,leftH:0,leftPYQ:0,leftTopics:0,leftMocks:0,leftFinal:0,backlogN:0,backlogH:0,loggedH:0,pyqDone:0,pyqCorrect:0,marks:0,mockScores:[],errs:{}};
+ ERR.forEach(e=>M.errs[e]=0);
+ const act=new Set();
+ TASKS.forEach(t=>{
+  const s=g(t);
+  if(s.done){M.doneN++;M.doneH+=t.hours;M.marks+=(MARKS[t.subject]||0)/SUBJ_N[t.subject];act.add(s.doneOn||t.date);}
+  else{M.undoneN++;M.leftH+=t.hours;M.leftPYQ+=t.pyq;
+   if(t.subject==='Mock Test')M.leftMocks++;else if(t.subject==='Final Revision')M.leftFinal++;else M.leftTopics++;
+   if(eff(t)<today){M.backlogN++;M.backlogH+=t.hours;}}
+  M.loggedH+=actualHours(t);M.pyqDone+=num(s.pyqDone)||0;M.pyqCorrect+=num(s.pyqCorrect)||0;
+  (s.errors||[]).forEach(e=>{if(e in M.errs)M.errs[e]++});
+  const ms=num(s.mockScore);if(t.isMock&&ms!==null)M.mockScores.push({d:actualDate(t),v:ms,t:t});
+ });
+ M.mockScores.sort((a,b)=>a.d.localeCompare(b.d));
+ // streaks
+ let cur=0;let d=today;if(!act.has(d))d=addDays(d,-1);
+ while(act.has(d)){cur++;d=addDays(d,-1);}
+ let best=0,run=0,prev=null;[...act].sort().forEach(x=>{run=(prev&&dayDiff(prev,x)===1)?run+1:1;best=Math.max(best,run);prev=x;});
+ M.streak={cur,best};M.act=act;
+ M.daysToExam=dayDiff(today,S.settings.examDate);
+ const win=today<=PLAN_END?dayDiff(today<PLAN_START?PLAN_START:today,PLAN_END)+1:Math.max(1,M.daysToExam);
+ M.req=M.undoneN?M.leftH/Math.max(1,win):0;
+ const base=today<PLAN_START?PLAN_START:today;
+ M.finish=M.undoneN?addDays(base,M.undoneN-1):null;
+ M.slack=M.finish?dayDiff(M.finish,S.settings.examDate):null;
+ M.paceFinish=null;
+ if(M.doneN>=3){const first=[...act].sort()[0];const el=Math.max(1,dayDiff(first,today)+1);const rate=M.doneN/el;if(rate>0&&M.undoneN)M.paceFinish=addDays(base,Math.ceil(M.undoneN/rate)-1);}
+ M.pct=M.doneH/TOTAL_H*100;
+ return M;
+}
+
+/* ---------- actions ---------- */
+function toggle(id){const t=TASKS.find(x=>x.id===id),s=w(t);s.done=!s.done;if(s.done){s.doneOn=todayISO();s.status='completed';}else{delete s.doneOn;if(s.status==='completed')s.status='';}save();}
+function setF(id,k,v){const t=TASKS.find(x=>x.id===id);w(t)[k]=v;save();}
+function toggleErr(id,e){const t=TASKS.find(x=>x.id===id),s=w(t);s.errors=s.errors||[];const i=s.errors.indexOf(e);if(i>=0)s.errors.splice(i,1);else s.errors.push(e);save();}
+function pull(id){S.over[id]=todayISO();save();}
+function setSetting(k,v){if(k==='examDate'&&!v)return;S.settings[k]=v;save();}
+function setFilter(f){FILTER=f;render();}
+function setSubj(v){SUBJ=v;render();}
+function goTo(id){let el=$('c_'+id);if(!el){FILTER='all';SUBJ='';OPEN[id]=true;render();el=$('c_'+id);}if(el)el.scrollIntoView({behavior:'smooth',block:'center'});}
+function replan(){
+ if(!confirm('Re-plan: every unfinished day is re-dated one per day starting today, keeping the original order. Your finished days stay as they are. Continue?'))return;
+ const base=todayISO()<PLAN_START?PLAN_START:todayISO();let i=0;
+ TASKS.filter(t=>!g(t).done).forEach(t=>{S.over[t.id]=addDays(base,i++);});save();
+}
+function clearReplan(){S.over={};save();}
+function exportData(){const b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='gate-cs-2027-progress.json';a.click();}
+function importData(ev){const f=ev.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{S=normalize(JSON.parse(r.result));save();}catch(e){alert('Could not read that file.');}};r.readAsText(f);}
+function resetAll(){if(confirm('Reset ALL progress, logs and re-plan? This cannot be undone.')){S=normalize({});save();}}
+function markMission(){const M=metrics(),t=mission(M).main;if(t&&!g(t).done)toggle(t.id);}
+
+/* ---------- derived views ---------- */
+function mission(M){
+ const list=TASKS.filter(t=>!g(t).done&&eff(t)<=M.today).sort((a,b)=>eff(a).localeCompare(eff(b))||a.idx-b.idx);
+ let main=list.find(t=>eff(t)===M.today)||list[0];
+ let backlog=list.filter(t=>t!==main&&eff(t)<M.today);
+ if(!main){main=TASKS.filter(t=>!g(t).done).sort((a,b)=>eff(a).localeCompare(eff(b))||a.idx-b.idx)[0]||null;backlog=[];}
+ return {main,backlog};
+}
+function motive(M){
+ if(M.undoneN===0)return {c:'good',t:'Plan complete. From here: one timed paper a day and your error log only.'};
+ const p=[];let c='';
+ if(M.backlogN>0){c='bad';p.push(`You are ${M.backlogN} day${M.backlogN>1?'s':''} behind (${f1(M.backlogH)} h). Clear one backlog block today and the gap starts closing.`);}
+ else{c='good';p.push('You are on schedule. Today only has to match the plan.');}
+ if(M.streak.cur>=2)p.push(`${M.streak.cur}-day streak — do not break it.`);
+ p.push(`${f1(M.marks)} of 85 marks of paper weight unlocked, ${f1(85-M.marks)} still ahead.`);
+ const q=QUOTES[Math.floor(Date.now()/86400000)%QUOTES.length];
+ return {c,t:p.join(' ')+' '+q};
+}
+function topHTML(M){
+ const ms=mission(M),t=ms.main,mt=motive(M);
+ let left='';
+ if(!t){left=`<div class="panel"><div class="eyebrow">All done</div><div class="mtitle">Every planned day is complete.</div><div class="motive good">${esc(mt.t)}</div></div>`;}
+ else{
+  const e=eff(t),isToday=e===M.today;
+  const unlock=MARKS[t.subject]?f1(MARKS[t.subject]/SUBJ_N[t.subject]):null;
+  left=`<div class="panel"><div class="eyebrow">${isToday?"Today's mission":(e<M.today?'Overdue, start here':'Next up')} · ${fmtDate(e)}</div>
+  <div class="mtitle">${esc(t.title)}</div>
+  <div class="ss">${esc(t.subject)} · ${t.minutes} min + 30 min aptitude${t.pyq?` · target ${t.pyq} PYQs`:''}${unlock?` · unlocks ≈${unlock} marks of paper weight`:''}</div>
+  <div class="notes">${esc(t.notes)}</div>
+  <div class="row"><button class="pri" onclick="markMission()">Mark this day done</button></div>
+  ${ms.backlog.length?`<div class="backlog"><b>Backlog (${ms.backlog.length})</b>${ms.backlog.slice(0,2).map(b=>`<div><span>${esc(b.title)}</span><span class="ss">${fmtDate(eff(b))} · <a href="#" style="color:var(--accent)" onclick="goTo('${b.id}');return false">open</a></span></div>`).join('')}${ms.backlog.length>2?`<div class="ss">+${ms.backlog.length-2} more overdue below</div>`:''}</div>`:''}
+  <div class="motive ${mt.c}">${esc(mt.t)}</div></div>`;
+ }
+ const C=2*Math.PI*54;
+ const right=`<div class="panel burden"><h2>The mountain</h2><div class="ringbox">
+ <svg viewBox="0 0 140 140" width="150" height="150"><circle cx="70" cy="70" r="54" class="rbg"/><circle cx="70" cy="70" r="54" class="rfg" stroke-dasharray="${(C*M.pct/100).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 70 70)"/><text x="70" y="70" class="rt">${Math.round(M.pct)}%</text><text x="70" y="90" class="rs">of plan hours</text></svg>
+ <ul style="list-style:none;padding:0;margin:0"><li><b>${f1(M.leftH)} h</b> still to study</li><li><b>${M.undoneN}</b> days left in the plan</li><li><b>${M.daysToExam>=0?M.daysToExam:0}</b> days to the exam</li></ul></div></div>`;
+ return left+right;
+}
+function statsHTML(M){
+ const C=[],X=[];const add=(l,v,sub,cls,pri)=>(pri?C:X).push(`<div class="stat ${cls||''}"><div class="sl">${l}</div><div class="sv">${v}</div><div class="ss">${sub||''}</div></div>`);
+ add('Days to exam',M.daysToExam>=0?M.daysToExam:'—',`from ${fmtDate(S.settings.examDate,true)}`,M.daysToExam<=14?'warn':'',1);
+ add('Study hours left',f1(M.leftH)+' h',`${f1(100-M.pct)}% of the plan remains`);
+ const rc=M.undoneN===0?'good':(M.req>AVG_H*1.15?'bad':(M.req>AVG_H*1.02?'warn':'good'));
+ add('Needed per day',f1(M.req)+' h',`planned ${f1(AVG_H)} h · plan ends ${fmtDate(PLAN_END)}`,rc,1);
+ add('Backlog',M.backlogN+(M.backlogN==1?' day':' days'),`${f1(M.backlogH)} h overdue`,M.backlogN?'bad':'good',1);
+ const at=M.pyqDone>0?Math.round(100*M.pyqCorrect/M.pyqDone)+'%':'—';
+ add('PYQs left',M.leftPYQ,`${M.pyqDone} logged · ${at} accuracy`);
+ add('Topic days left',M.leftTopics,`${M.leftMocks} mock + ${M.leftFinal} revision days`);
+ add('Streak',M.streak.cur+(M.streak.cur==1?' day':' days'),`best ${M.streak.best} days`,M.streak.cur>=3?'good':'');
+ add('Marks unlocked',f1(M.marks)+' / 85',"paper weight from finished days","",1);
+ add('Hours logged',f1(M.loggedH)+' h',`${f1(M.doneH)} h of plan completed`);
+ let fin='—',fs='',fc='good';
+ if(M.finish){fin=fmtDate(M.finish);
+  fs=M.slack>=0?`${M.slack} days before exam if you do one day per day`:`${-M.slack} days AFTER exam start at one day per day`;
+  if(M.paceFinish)fs+=` · at your pace ${fmtDate(M.paceFinish)}`;
+  fc=M.slack<0?'bad':(M.slack<5?'warn':'good');}
+ else{fin='Done';fs='all planned days complete';}
+ add('Projected finish',fin,fs,fc);
+ return `<div class="grid g4">${C.join('')}</div>`+dt('more','More numbers',`<div class="grid g3">${X.join('')}</div>`,false);
+}
+function progHTML(M){
+ const T=[['burn','Burn-down',burnHTML],['weekly','Weekly hours',weeklyHTML],['mock','Mock scores',mockHTML],['days','All days',heatHTML]];
+ const tabs=T.map(([k,l])=>`<button role="tab" aria-selected="${TAB===k}" class="tab ${TAB===k?'on':''}" onclick="setTab('${k}')">${l}</button>`).join('');
+ const f=T.find(x=>x[0]===TAB)[2];
+ return `<div class="tabs" role="tablist">${tabs}</div>${nh(f(M))}`;
+}
+function insightsHTML(M){
+ const nWeak=TASKS.filter(isWeak).length;
+ return dt('i_sub','Subject board',nh(subjectsHTML(M)),false)+dt('i_weak','Weak spots'+(nWeak?` <span class="cnt">${nWeak}</span>`:''),nh(weakHTML(M)),false)+dt('i_leak','Where marks leak',nh(leaksHTML(M)),false)+dt('i_bad','Milestones',nh(badgesHTML(M)),false);
+}
+function toolsHTML(){
+ const hasOver=Object.keys(S.over).length>0;
+ return dt('tools','Settings and tools',`<div class="settings"><label>Exam date <input type="date" value="${esc(S.settings.examDate)}" onchange="setSetting('examDate',this.value)"></label><label>Target mock score <input type="number" min="0" max="100" style="width:80px" value="${esc(S.settings.target)}" onchange="setSetting('target',+this.value)"></label></div>
+ <div class="row"><button onclick="replan()">Re-plan from today</button>${hasOver?'<button onclick="clearReplan()">Undo re-plan</button>':''}<button onclick="exportData()">Export backup</button><button onclick="document.getElementById('imp').click()">Import backup</button><input type="file" id="imp" accept=".json" style="display:none" onchange="importData(event)"><button class="danger" onclick="resetAll()">Reset all data</button></div>
+ <div class="ss" style="margin-top:8px">Everything is saved on this device, in this browser, as you type. It never leaves your phone or computer. Clearing site data erases it, so export a backup now and then.</div>`,false);
+}
+
+function cardS(){const c=S.settings.card||{};return {name:c.name||'',theme:c.theme||'navy',fmt:c.fmt||'post',line:c.line||''};}
+function setCard(k,v){S.settings.card=Object.assign(cardS(),S.settings.card||{},{[k]:v});save();}
+const THEMES={
+ navy:{bg:'#081329',bg2:'#10244a',ink:'#eaf0fa',mute:'#8fa3c4',acc:'#f5a524',accInk:'#2a1a00',dim:'#1f3560'},
+ amber:{bg:'#f5a524',bg2:'#ffbf4d',ink:'#0b1a36',mute:'#5b4300',acc:'#0b1a36',accInk:'#ffffff',dim:'#d98d0f'},
+ paper:{bg:'#f3f6fc',bg2:'#ffffff',ink:'#0b1a36',mute:'#566a8f',acc:'#e8920c',accInk:'#2a1a00',dim:'#d5deee'}
+};
+function shareHTML(){
+ const c=cardS();
+ const tb=(k,v,l,cur)=>`<button class="tab ${cur===v?'on':''}" onclick="setCard('${k}','${v}')">${l}</button>`;
+ return dt('share','Share your progress',`<div class="sharegrid"><div class="sharectl">
+ <label class="fl">Your name or Instagram handle<input type="text" maxlength="28" placeholder="@yourhandle" value="${esc(c.name)}" onchange="setCard('name',this.value.trim())"></label>
+ <label class="fl">One line for the card<input type="text" maxlength="60" placeholder="Boring and consistent beats brilliant" value="${esc(c.line)}" onchange="setCard('line',this.value.trim())"></label>
+ <div class="fl">Style<div class="tabs">${tb('theme','navy','Navy',c.theme)}${tb('theme','amber','Amber',c.theme)}${tb('theme','paper','Light',c.theme)}</div></div>
+ <div class="fl">Size<div class="tabs">${tb('fmt','post','Post 4:5',c.fmt)}${tb('fmt','story','Story 9:16',c.fmt)}</div></div>
+ <div class="row"><button class="pri" onclick="shareCard()">Share</button><button onclick="downloadCard()">Download image</button></div>
+ <div class="ss" style="margin-top:8px">The card is drawn on your device. Only the numbers shown on it are included.</div>
+ </div><canvas id="cardcv" class="cardcv" aria-label="Preview of your progress card"></canvas></div>`,false);
+}
+function rr(x,c,X,Y,w,h,r){x.beginPath();if(x.roundRect)x.roundRect(X,Y,w,h,r);else x.rect(X,Y,w,h);}
+function drawCard(M){
+ const cv=document.getElementById('cardcv');if(!cv)return;
+ const c=cardS(),T=THEMES[c.theme]||THEMES.navy,W=1080,H=c.fmt==='story'?1920:1350,oy=(H-1350)/2;
+ cv.width=W;cv.height=H;const x=cv.getContext('2d');
+ const FD='"Bricolage Grotesque","Segoe UI",system-ui,sans-serif',FB='"Figtree","Segoe UI",system-ui,sans-serif';
+ const g2=x.createLinearGradient(0,0,0,H);g2.addColorStop(0,T.bg2);g2.addColorStop(1,T.bg);x.fillStyle=g2;x.fillRect(0,0,W,H);
+ x.textBaseline='alphabetic';
+ // brand
+ x.fillStyle=T.acc;rr(x,0,80,oy+70,60,60,16);x.fill();x.fillStyle=T.accInk;x.font='800 36px '+FD;x.textAlign='center';x.fillText('A',110,oy+113);
+ x.textAlign='left';x.fillStyle=T.ink;x.font='700 42px '+FD;x.fillText('Abhi',158,oy+114);const aw=x.measureText('Abhi').width;x.fillStyle=T.acc;x.fillText('Hub',158+aw,oy+114);
+ // title
+ const nm=c.name||'My progress';
+ x.fillStyle=T.acc;x.font='600 44px '+FB;x.fillText(nm,80,oy+230);
+ x.fillStyle=T.ink;x.font='800 128px '+FD;x.fillText('GATE CS 2027',80,oy+350);
+ x.fillStyle=T.mute;x.font='500 40px '+FB;x.fillText((M.daysToExam>=0?M.daysToExam:0)+' days to the exam',80,oy+415);
+ // ring
+ const cx=540,cy=oy+680,R=190,C0=-Math.PI/2;
+ x.lineWidth=40;x.lineCap='round';x.strokeStyle=T.dim;x.beginPath();x.arc(cx,cy,R,0,Math.PI*2);x.stroke();
+ const pct=Math.max(0,Math.min(100,M.pct));if(pct>0){x.strokeStyle=T.acc;x.beginPath();x.arc(cx,cy,R,C0,C0+Math.PI*2*pct/100);x.stroke();}
+ x.fillStyle=T.ink;x.textAlign='center';x.font='800 130px '+FD;x.fillText(Math.round(pct)+'%',cx,cy+34);
+ x.fillStyle=T.mute;x.font='500 30px '+FB;x.fillText('of plan hours done',cx,cy+84);
+ // stats
+ const total=TASKS.length,st=[[M.doneN+'/'+total,'days done'],[M.streak.cur+(M.streak.cur==1?' day':' days'),'current streak'],[f1(M.loggedH)+' h','hours logged'],[f1(M.marks)+'/85','marks unlocked']];
+ st.forEach((v,i)=>{const X=80+(i%2)*460,Y=oy+965+Math.floor(i/2)*125;x.textAlign='left';x.fillStyle=T.ink;x.font='750 64px '+FD;x.fillText(v[0],X,Y);x.fillStyle=T.mute;x.font='500 28px '+FB;x.fillText(v[1],X,Y+40);});
+ // day grid
+ const cols=29,cs=28,gp=5,gx=(W-(cols*cs+(cols-1)*gp))/2;
+ TASKS.slice().sort((a,b)=>a.idx-b.idx).forEach((t,i)=>{const X=gx+(i%cols)*(cs+gp),Y=oy+1225+Math.floor(i/cols)*(cs+gp);x.fillStyle=g(t).done?T.acc:T.dim;rr(x,0,X,Y,cs,cs,7);x.fill();});
+ // footer
+ x.textAlign='left';x.fillStyle=T.ink;x.font='600 32px '+FB;
+ const line=c.line||(M.doneN+' days down, '+M.undoneN+' to go.');
+ x.fillText(line.length>46?line.slice(0,45)+'…':line,80,oy+1318);
+ x.textAlign='right';x.fillStyle=T.mute;x.font='500 28px '+FB;x.fillText('abhihub.edu.eu.org',W-80,oy+1318);
+}
+function cardBlob(){return new Promise(r=>document.getElementById('cardcv').toBlob(r,'image/png'));}
+async function downloadCard(){const b=await cardBlob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='gate-cs-2027-progress.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);}
+async function shareCard(){const b=await cardBlob();const f=new File([b],'gate-cs-2027-progress.png',{type:'image/png'});
+ try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],text:'My GATE CS 2027 progress, tracked with AbhiHub. abhihub.edu.eu.org'});return;}}catch(e){if(e&&e.name==='AbortError')return;}
+ downloadCard();}
+function datesList(){const a=[];let d=PLAN_START;while(d<=PLAN_END){a.push(d);d=addDays(d,1);}return a;}
+function burnHTML(M){
+ const days=datesList(),n=days.length,W=720,H=240,L=46,R=12,T=14,B=28,iw=W-L-R,ih=H-T-B;
+ const X=i=>L+iw*i/n,Y=v=>T+ih*(1-v/TOTAL_H);
+ const plan={},done={};
+ TASKS.forEach(t=>{plan[t.date]=(plan[t.date]||0)+t.hours;const dd=doneDate(t);if(dd)done[dd]=(done[dd]||0)+t.hours;});
+ let ip=`M${X(0)},${Y(TOTAL_H)}`,ap=ip,cp=0,ca=0;
+ days.forEach((d,i)=>{
+  cp+=plan[d]||0;ip+=` L${X(i+1).toFixed(1)},${Y(TOTAL_H-cp).toFixed(1)}`;
+  if(d<=M.today){ca+=done[d]||0;if(i===n-1)Object.keys(done).forEach(k=>{if(k>PLAN_END)ca+=done[k]});ap+=` L${X(i+1).toFixed(1)},${Y(Math.max(0,TOTAL_H-ca)).toFixed(1)}`;}
+ });
+ let grid='';[0,.25,.5,.75,1].forEach(p=>{const v=TOTAL_H*p;grid+=`<line class="ax" x1="${L}" x2="${W-R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="axt" x="${L-6}" y="${(Y(v)+3).toFixed(1)}" text-anchor="end">${Math.round(v)}h</text>`;});
+ let tx='';
+ if(M.today>=PLAN_START&&M.today<=PLAN_END){const xi=X(dayDiff(PLAN_START,M.today)+1).toFixed(1);tx=`<line class="l-today" x1="${xi}" x2="${xi}" y1="${T}" y2="${H-B}"/><text class="axt" x="${xi}" y="${H-B+12}" text-anchor="middle">today</text>`;}
+ const ahead=(()=>{let pl=0;TASKS.forEach(t=>{if(t.date<=M.today)pl+=t.hours});return M.doneH-pl;})();
+ const msg=ahead>=0?`${f1(ahead)} h ahead of the plan line.`:`${f1(-ahead)} h behind the plan line — that gap is the debt to repay.`;
+ return `<h2>Burn-down: hours remaining</h2><svg class="chart" viewBox="0 0 ${W} ${H}">${grid}<path class="l-ideal" d="${ip}"/><path class="l-act" d="${ap}"/>${tx}<text class="axt" x="${L}" y="${H-8}">${fmtDate(PLAN_START)}</text><text class="axt" x="${W-R}" y="${H-8}" text-anchor="end">${fmtDate(PLAN_END)}</text></svg>
+ <div class="legend"><span><i class="dot" style="background:#64748b"></i>Planned</span><span><i class="dot" style="background:var(--accent)"></i>Actual</span><span>${msg}</span></div>`;
+}
+function weeklyHTML(M){
+ const nW=Math.ceil(datesList().length/7),pl=Array(nW).fill(0),ac=Array(nW).fill(0);
+ const wk=d=>Math.max(0,Math.min(nW-1,Math.floor(dayDiff(PLAN_START,d)/7)));
+ TASKS.forEach(t=>{pl[wk(t.date)]+=t.hours;const h=actualHours(t);if(h>0)ac[wk(actualDate(t))]+=h;});
+ const mx=Math.max(...pl,...ac,1),W=420,H=210,L=34,B=26,T=10,bw=(W-L-8)/nW;
+ let bars='';
+ for(let i=0;i<nW;i++){const x=L+i*bw,h1=(H-B-T)*pl[i]/mx,h2=(H-B-T)*ac[i]/mx;
+  bars+=`<rect x="${(x+4).toFixed(1)}" y="${(H-B-h1).toFixed(1)}" width="${(bw/2-5).toFixed(1)}" height="${h1.toFixed(1)}" fill="#64748b"/><rect x="${(x+bw/2).toFixed(1)}" y="${(H-B-h2).toFixed(1)}" width="${(bw/2-5).toFixed(1)}" height="${h2.toFixed(1)}" fill="var(--accent)"/><text class="axt" x="${(x+bw/2).toFixed(1)}" y="${H-10}" text-anchor="middle">W${i+1}</text>`;}
+ return `<h2>Weekly hours: planned vs actual</h2><svg class="chart" viewBox="0 0 ${W} ${H}"><line class="ax" x1="${L}" x2="${W-4}" y1="${H-B}" y2="${H-B}"/><text class="axt" x="${L-4}" y="${T+8}" text-anchor="end">${Math.round(mx)}h</text>${bars}</svg><div class="legend"><span><i class="dot" style="background:#64748b"></i>Planned</span><span><i class="dot" style="background:var(--accent)"></i>Actual</span></div>`;
+}
+function mockHTML(M){
+ const W=420,H=210,L=34,B=26,T=10,iw=W-L-12,ih=H-B-T,sc=M.mockScores,tg=S.settings.target;
+ const Y=v=>T+ih*(1-v/100);
+ let body=`<line class="ax" x1="${L}" x2="${W-8}" y1="${H-B}" y2="${H-B}"/><line class="l-tgt" x1="${L}" x2="${W-8}" y1="${Y(tg).toFixed(1)}" y2="${Y(tg).toFixed(1)}"/><text class="axt" x="${L-4}" y="${(Y(tg)+3).toFixed(1)}" text-anchor="end">${tg}</text><text class="axt" x="${L-4}" y="${T+8}" text-anchor="end">100</text>`;
+ if(sc.length){
+  const X=i=>L+(sc.length===1?iw/2:iw*i/(sc.length-1));
+  body+=`<path d="${sc.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(p.v).toFixed(1)).join(' ')}" fill="none" stroke="var(--accent)" stroke-width="3"/>`;
+  sc.forEach((p,i)=>{body+=`<circle cx="${X(i).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="5" fill="${p.v>=tg?'var(--good)':'var(--warn)'}"><title>${esc(p.t.title)}: ${p.v}</title></circle><text class="axt" x="${X(i).toFixed(1)}" y="${(Y(p.v)-9).toFixed(1)}" text-anchor="middle">${p.v}</text>`;});
+ }
+ const avg=sc.length?f1(sc.reduce((a,p)=>a+p.v,0)/sc.length):'—';
+ const last=sc.length?sc[sc.length-1].v:null;
+ const gap=last!==null?(last>=tg?`Last mock is ${f1(last-tg)} above target.`:`Last mock is ${f1(tg-last)} marks short of target.`):'Log a score on each full-mock card to see your trend here.';
+ return `<h2>Mock score trend</h2><svg class="chart" viewBox="0 0 ${W} ${H}">${body}</svg><div class="legend"><span><i class="dot" style="background:var(--good)"></i>Target ${tg}</span><span>${sc.length} scored · avg ${avg}</span><span>${gap}</span></div>`;
+}
+function heatHTML(M){
+ const cells=TASKS.map((t,i)=>{const s=g(t),e=eff(t);let c='fut';
+  if(s.done)c='done';else if(s.status==='partial')c='part';else if(s.status==='skipped')c='skip';else if(e<M.today)c='late';
+  const td=(e===M.today&&!s.done)?' today':'';
+  return `<div class="hc ${c}${td}" title="${esc(fmtDate(e)+' · '+t.title)}" onclick="goTo('${t.id}')">${i+1}</div>`;}).join('');
+ return `<h2>Every day at a glance</h2><div class="heat">${cells}</div><div class="legend"><span><i class="dot" style="background:var(--accent)"></i>Done</span><span><i class="dot" style="background:var(--warn)"></i>Partial</span><span><i class="dot" style="background:#8e8bd8"></i>Skipped</span><span><i class="dot" style="background:var(--bad)"></i>Overdue</span><span><i class="dot" style="background:var(--line)"></i>Upcoming</span></div>`;
+}
+function subjectsHTML(M){
+ const cards=SUBJ_ORDER.map(sj=>{
+  const ts=TASKS.filter(t=>t.subject===sj),n=ts.length,d=ts.filter(t=>g(t).done).length;
+  const hl=ts.filter(t=>!g(t).done).reduce((a,t)=>a+t.hours,0);
+  const accs=ts.map(t=>acc(g(t))).filter(x=>x!==null),cfs=ts.map(t=>num(g(t).confidence)).filter(x=>x!==null);
+  const ao=accs.length?Math.round(accs.reduce((a,b)=>a+b,0)/accs.length):null,co=cfs.length?cfs.reduce((a,b)=>a+b,0)/cfs.length:null;
+  const st=d===n?['Cleared','good']:(d>0?['In progress','warn']:['Not started','']);
+  const weak=(ao!==null&&ao<60)||(co!==null&&co<=5);
+  return `<div class="subj"><div class="sh"><b>${esc(sj)}</b><span class="chip2 ${st[1]}">${st[0]}</span></div><div class="bar"><i style="width:${(100*d/n).toFixed(0)}%"></i></div>
+  <div class="ss">${d}/${n} days · ${f1(hl)} h left${MARKS[sj]?` · ${MARKS[sj]} marks weight`:''}</div>
+  <div class="ss">${ao!==null?`PYQ accuracy ${ao}%`:'No accuracy logged'}${co!==null?` · confidence ${f1(co)}/10`:''} ${weak?'<span class="chip2 bad">needs repair</span>':''}</div></div>`;}).join('');
+ return `<h2>Subject board</h2><div class="subs">${cards}</div>`;
+}
+function weakHTML(M){
+ const list=TASKS.filter(isWeak).sort((a,b)=>(acc(g(a))??101)-(acc(g(b))??101)).slice(0,6);
+ const rows=list.map(t=>{const s=g(t),a=acc(s),c=num(s.confidence);return `<div class="wk"><span>${esc(t.title)}</span><span class="ss">${a!==null?a+'% acc':''} ${c!==null?'· conf '+c:''} ${s.status==='partial'||s.status==='skipped'?'· '+s.status:''} <a href="#" style="color:var(--accent)" onclick="goTo('${t.id}');return false">open</a></span></div>`}).join('');
+ return `<h2>Weak spots to repair</h2>${rows||'<div class="ss">Nothing flagged yet. Log PYQ accuracy and confidence on each day card (accuracy under 60%, confidence 5 or lower, or a partial/skipped status flags it here).</div>'}`;
+}
+function leaksHTML(M){
+ const tot=ERR.reduce((a,e)=>a+M.errs[e],0),mx=Math.max(1,...ERR.map(e=>M.errs[e]));
+ const rows=ERR.map(e=>`<div class="leak"><span>${e}</span><div class="bar" style="margin:0"><i style="width:${(100*M.errs[e]/mx).toFixed(0)}%;background:var(--bad)"></i></div><span>${M.errs[e]}</span></div>`).join('');
+ let top='';if(tot){const b=ERR.slice().sort((x,y)=>M.errs[y]-M.errs[x])[0];top=`<div class="motive"><b>Biggest leak: ${b}.</b> ${ADVICE[b]}</div>`;}
+ return `<h2>Where marks leak</h2>${rows}${top||'<div class="ss">Tag mistakes on day cards (Concept, Calculation, Misread, Time, Silly) to see which kind costs you most.</div>'}`;
+}
+function badgesHTML(M){
+ const B=[];const add=(ic,t,d,ok)=>B.push(`<div class="badge ${ok?'ok':''}" title="${esc(d)}"><div class="ic">${ic}</div><b>${esc(t)}</b><span class="ss">${esc(d)}</span></div>`);
+ add('1','First step','Finish your first day',M.doneN>=1);
+ [3,7,14,30].forEach(n=>add('S',n+'-day streak','Study '+n+' days in a row',M.streak.best>=n));
+ add('⛰️','Halfway','50% of plan hours done',M.pct>=50);
+ [100,300,600].forEach(n=>add('Q',n+' PYQs','Log '+n+' PYQs attempted',M.pyqDone>=n));
+ add('M','First mock','Log a mock score',M.mockScores.length>=1);
+ add('5','5 mocks scored','Log five mock scores',M.mockScores.length>=5);
+ add('★','Target hit','Score at or above target',M.mockScores.some(x=>x.v>=S.settings.target));
+ SUBJ_ORDER.filter(x=>MARKS[x]).forEach(sj=>add('✅',sj+' cleared','All '+sj+' days done',TASKS.filter(t=>t.subject===sj).every(t=>g(t).done)));
+ add('✓','Syllabus complete','Every topic day done',TASKS.filter(t=>MARKS[t.subject]).every(t=>g(t).done));
+ return `<h2>Milestones</h2><div class="badges">${B.join('')}</div>`;
+}
+function controlsHTML(n,tot){
+ const fb=(k,l)=>`<button class="${FILTER===k?'on':''}" onclick="setFilter('${k}')">${l}</button>`;
+ return `<div class="filters"><h2 style="margin:0">Your days</h2><span class="ss">${n} of ${tot}</span><span style="flex:1"></span>${fb('focus','Focus')}${fb('all','All')}${fb('done','Done')}
+ ${FILTER!=='focus'?`<select aria-label="Subject" onchange="setSubj(this.value)"><option value="">All subjects</option>${SUBJ_ORDER.map(s=>`<option ${SUBJ===s?'selected':''}>${esc(s)}</option>`).join('')}</select>`:''}</div>`;
+}
+function card(t){
+ const s=g(t),e=eff(t),td=todayISO(),a=acc(s);
+ const cls='day'+(s.done?' done':'')+(!s.done&&e<td?' late':'')+(e===td?' today':'');
+ const errs=ERR.map(x=>`<button class="chip ${(s.errors||[]).indexOf(x)>=0?'on':''}" onclick="toggleErr('${t.id}','${x}')">${x}</button>`).join('');
+ const sel=v=>s.status===v?'selected':'';
+ const act=s.done?`<span class="chip2 good">Done</span><button onclick="toggle('${t.id}')">Reopen</button>`:`<button class="pri" onclick="toggle('${t.id}')">Mark done</button>`;
+ const log=`<div class="notes">${esc(t.notes)}</div>
+ <div class="fields"><label>Hours studied <input type="number" min="0" max="16" step="0.5" value="${esc(s.hours||'')}" onchange="setF('${t.id}','hours',this.value)"></label>
+ <label>PYQs tried <input type="number" min="0" value="${esc(s.pyqDone||'')}" onchange="setF('${t.id}','pyqDone',this.value)"></label>
+ <label>Correct <input type="number" min="0" value="${esc(s.pyqCorrect||'')}" onchange="setF('${t.id}','pyqCorrect',this.value)"></label>
+ <label>Confidence /10 <input type="number" min="0" max="10" value="${esc(s.confidence||'')}" onchange="setF('${t.id}','confidence',this.value)"></label>
+ ${a!==null?`<span class="chip2 ${a>=70?'good':(a>=50?'warn':'bad')}">accuracy ${a}%</span>`:''}</div>
+ ${t.isMock?`<div class="fields"><label>Mock score /100 <input type="number" min="-30" max="100" step="0.33" value="${esc(s.mockScore||'')}" onchange="setF('${t.id}','mockScore',this.value)"></label><label>Attempted <input type="number" min="0" max="65" value="${esc(s.attempted||'')}" onchange="setF('${t.id}','attempted',this.value)"></label></div>`:''}
+ <div class="fields"><span class="ss">Mistake types</span>${errs}</div>
+ <div class="fields"><select aria-label="Status" onchange="setF('${t.id}','status',this.value)"><option value="">Status</option><option value="completed" ${sel('completed')}>Completed</option><option value="partial" ${sel('partial')}>Partially done</option><option value="skipped" ${sel('skipped')}>Skipped</option></select>
+ <label><input type="checkbox" ${s.apt?'checked':''} onchange="setF('${t.id}','apt',this.checked)"> Aptitude done</label>
+ ${!s.done&&e!==td?`<button onclick="pull('${t.id}')">Pull to today</button>`:''}</div>
+ <textarea placeholder="Mistakes, formulas, doubts, tomorrow's focus" onchange="setF('${t.id}','notes',this.value)">${esc(s.notes||'')}</textarea>`;
+ return `<div class="${cls}" id="c_${t.id}"><div class="top"><div class="tl"><div class="ss">${fmtDate(e,true)}${S.over[t.id]&&S.over[t.id]!==t.date?` · moved from ${fmtDate(t.date)}`:''}${!s.done&&e<td?' · <b style="color:var(--bad)">overdue</b>':''}</div><div class="title">${esc(t.title)}</div><div class="ss">${esc(t.subject)} · ${t.minutes} min${t.pyq?` · ${t.pyq} PYQs`:''}</div></div><div class="act">${act}</div></div>
+ ${dt('c_'+t.id,'Notes and log',log,e===td&&!s.done)}</div>`;
+}
+function visible(t){
+ const s=g(t),e=eff(t),td=todayISO();
+ if(SUBJ&&t.subject!==SUBJ)return false;
+ switch(FILTER){case 'today':return !s.done&&e<=td;case 'pending':return !s.done;case 'done':return !!s.done;case 'weak':return isWeak(t);default:return true;}
+}
+function render(){
+ const y=window.scrollY,M=metrics(),td=todayISO();
+ $('top').innerHTML=topHTML(M);$('stats').innerHTML=statsHTML(M);$('prog').innerHTML=progHTML(M);
+ $('insights').innerHTML=insightsHTML(M);$('tools').innerHTML=toolsHTML();
+ const dn=Math.max(M.daysToExam,0);$('hdrnote').innerHTML=dn+' days to exam · '+esc(fmtDate(S.settings.examDate,true));
+ let all=TASKS.slice().sort((a,b)=>eff(a).localeCompare(eff(b))||a.idx-b.idx),list;
+ if(FILTER==='focus'){const p=all.filter(t=>!g(t).done);list=[...p.filter(t=>eff(t)<=td),...p.filter(t=>eff(t)>td).slice(0,3)];}
+ else{list=all.filter(t=>(!SUBJ||t.subject===SUBJ)&&(FILTER!=='done'||g(t).done));}
+ $('controls').innerHTML=controlsHTML(list.length,TASKS.length);
+ $('list').innerHTML=list.map(card).join('')||'<div class="panel ss">Nothing here yet. Mark a day done and it will appear under Done.</div>';
+ $('share').innerHTML=shareHTML();drawCard(M);paintSave();
+ window.scrollTo(0,y);
+}
+render();
+</script></body></html>
